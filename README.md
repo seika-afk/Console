@@ -1,8 +1,4 @@
-
-# CONSOLE
-
-## Project Title
-CONSOLE : cs
+# CONSOLE : cs
 
 ## Description
 This is a command-line tool that leverages llm to interpret user input and suggest single-line commands or text. It provides an interactive interface for the user to review the AI's suggestion and confirm its execution, adding a safety layer before running potentially system-modifying commands.
